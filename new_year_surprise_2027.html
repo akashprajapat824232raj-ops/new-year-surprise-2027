@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A New Year Surprise ✨</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(circle at top,#34205f,#090b20 65%);color:#fff;font-family:system-ui,sans-serif;text-align:center;overflow:hidden;padding:22px}
+.card{width:min(560px,100%);padding:34px 22px;border:1px solid #ffffff35;border-radius:28px;background:#ffffff0d;box-shadow:0 20px 80px #0008;backdrop-filter:blur(10px);position:relative;z-index:1}
+.kicker{letter-spacing:5px;color:#f8d989;font-size:12px}.year{font-size:clamp(68px,18vw,112px);line-height:1;margin:18px 0;color:#ffe8a3;text-shadow:0 0 12px #ffd76b,0 0 38px #ff9e45;font-weight:900}
+h1{font-size:clamp(26px,7vw,38px);margin:8px 0 14px}.message{font-size:17px;line-height:1.8;color:#eee;margin:14px auto;max-width:440px}
+button{border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(100deg,#ffe49a,#ffb84d);font-weight:800;font-size:16px;color:#251536;cursor:pointer;margin-top:14px;box-shadow:0 8px 30px #ffb84d55}
+#extra{display:none;margin-top:22px;padding:18px;border-radius:18px;background:#ffffff12;color:#fff;line-height:1.8}
+.spark{position:fixed;width:5px;height:5px;border-radius:50%;background:#ffe9a6;box-shadow:0 0 14px 4px #ffca66;animation:fall linear infinite;opacity:.8}
+@keyframes fall{from{transform:translateY(-10vh) rotate(0)}to{transform:translateY(110vh) rotate(360deg)}}
+footer{font-size:12px;color:#c7c2db;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="card">
+ <div class="kicker">A LITTLE SURPRISE FOR YOU</div>
+ <div class="year">2027</div>
+ <h1>✨ Happy New Year! ✨</h1>
+ <p class="message">नया साल आपके जीवन में नई उम्मीदें, ढेर सारी खुशियाँ और यादगार पल लेकर आए। आपकी हर अच्छी कोशिश को सफलता मिले और हर दिन मुस्कान की एक नई वजह मिले। ❤️</p>
+ <button onclick="document.getElementById('extra').style.display='block';this.style.display='none'">🎁 आपका सरप्राइज़ खोलें</button>
+ <div id="extra">मेरी तरफ़ से आपके लिए एक छोटी-सी दुआ—<br><b>2027 आपका अब तक का सबसे खूबसूरत साल बने!</b><br>खुश रहिए, स्वस्थ रहिए और चमकते रहिए। 🌟</div>
+ <footer>With warm wishes, from my side ❤️</footer>
+</div>
+<script>
+for(let i=0;i<42;i++){let s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(5+Math.random()*8)+'s';s.style.animationDelay=(-Math.random()*12)+'s';s.style.opacity=.25+Math.random()*.7;document.body.appendChild(s)}
+</script>
+</body>
+</html>
