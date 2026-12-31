@@ -1,0 +1,1 @@
+Upload every file in this folder to the ROOT of your GitHub repository. Keep index.html as the start page. GitHub Pages: Settings > Pages > Deploy from a branch > main > /(root). Seven linked pages and shared style.css are included.
