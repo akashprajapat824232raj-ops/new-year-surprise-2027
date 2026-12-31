@@ -1,1 +1,126 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090713"><title>Happy New Year 2027 · Akash</title><link rel="stylesheet" href="style.css"></head><body><div class="shell"><header class="top"><span>✦ AKASH PRESENTS · 2027</span><button class="sound" onclick="toggleSound()">♫ SOUND OFF</button></header><nav><a class="active" href="index.html">01 Welcome</a><a class="" href="journey.html">02 Journey</a><a class="" href="message.html">03 Message</a><a class="" href="dreams.html">04 Dreams</a><a class="" href="magic.html">05 Magic</a><a class="" href="celebration.html">06 Celebrate</a><a class="" href="final.html">07 Final</a></nav><main><div class="eyebrow">A LITTLE WONDER, MADE WITH WARMTH</div><div class="display">2027</div><h1 class="heading">A Special New Year<br><span class="gold">Surprise For You</span></h1><p class="lead">Some wishes deserve more than a message. This little experience was created to send a little light, hope and happiness your way.</p><a class="btn" href="journey.html">ENTER THE EXPERIENCE ✦</a><div class="signature">With love & best wishes, Akash ❤️</div></main><div class="footer">A LITTLE DIGITAL GIFT · MADE WITH WARM WISHES BY AKASH</div></div><script>function toggleSound(){let b=document.querySelector('.sound');b.textContent=b.textContent.includes('OFF')?'♫ SOUND OFF':'♫ SOUND OFF'}function shareWish(){window.open('https://wa.me/?text='+encodeURIComponent('A special New Year 2027 surprise from Akash ✨ '+location.href),'_blank')}let c=document.getElementById('fireworks'),x=c&&c.getContext('2d'),s=[];function size(){if(c){c.width=innerWidth;c.height=innerHeight}}addEventListener('resize',size);size();function burst(a,b){if(!x)return;for(let i=0;i<65;i++){let t=Math.random()*6.28,v=1+Math.random()*5;s.push({x:a,y:b,vx:Math.cos(t)*v,vy:Math.sin(t)*v,l:65})}}if(c){addEventListener('pointerdown',e=>burst(e.clientX,e.clientY));(function draw(){x.clearRect(0,0,c.width,c.height);s=s.filter(p=>p.l>0);for(let p of s){x.fillStyle='rgba(255,211,120,'+p.l/70+')';x.beginPath();x.arc(p.x,p.y,2,0,7);x.fill();p.x+=p.vx;p.y+=p.vy;p.vy+=.03;p.l--}requestAnimationFrame(draw)})()}function celebrate(){let n=3,e=document.getElementById('count'),t=setInterval(()=>{n--;if(n>0)e.textContent=n;else{clearInterval(t);e.textContent='2027';for(let i=0;i<9;i++)setTimeout(()=>burst(Math.random()*innerWidth,Math.random()*innerHeight*.7),i*220)}},650)}</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090611">
+  <meta name="description" content="A little happiness, wrapped in gold. A New Year 2027 digital surprise by Akash.">
+  <title>A Little Magic for 2027 — Akash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="music-dock" id="musicDock" aria-label="Music controls">
+    <span class="music-note">♫</span>
+    <span class="music-label">A little melody</span>
+    <button id="playPause" aria-label="Play or pause music" title="Play / Pause">Ⅱ</button>
+    <button id="muteToggle" aria-label="Mute or unmute music" title="Mute / Unmute">◖</button>
+  </div>
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+    <section class="scene intro active" id="intro">
+      <div class="eyebrow"><span></span> A PRIVATE LITTLE SURPRISE <span></span></div>
+      <p class="intro-line">Someone has prepared a little happiness for you...</p>
+      <div class="gift-stage" id="mainGift" role="img" aria-label="A mysterious golden gift box">
+        <div class="gift-halo"></div><div class="gift-shadow"></div>
+        <div class="gift-box">
+          <div class="gift-lid"><i class="bow bow-left"></i><i class="bow bow-right"></i><i class="bow-knot"></i></div>
+          <div class="gift-body"><i class="ribbon-v"></i><i class="ribbon-h"></i></div>
+        </div>
+        <div class="gift-spark spark-a">✦</div><div class="gift-spark spark-b">✧</div><div class="gift-spark spark-c">✦</div>
+      </div>
+      <h1 class="intro-question">Are You Ready For A <em>Magical Surprise?</em></h1>
+      <button class="gold-button open-main" id="openGift"><span>🎁</span> OPEN YOUR SPECIAL GIFT <b>↗</b></button>
+      <p class="tiny-note">MADE WITH A LITTLE MAGIC · BY AKASH</p>
+    </section>
+
+    <section class="scene reveal-section" id="reveal">
+      <div class="section-kicker">A NEW BEGINNING · 01</div>
+      <div class="year-wrap"><div class="year-aura"></div><h2 class="year-title">HAPPY NEW YEAR <strong>2027</strong></h2></div>
+      <p class="subtitle">Welcome to a brand-new chapter of life.</p>
+      <div class="gold-rule"></div>
+      <p class="soft-copy">May the pages ahead be filled with wonder, courage and beautiful moments.</p>
+      <button class="text-button" data-next="shayari">LET THE WISHES UNFOLD <span>↓</span></button>
+    </section>
+
+    <section class="scene content-section" id="shayari">
+      <div class="section-kicker">WORDS FROM THE HEART · 02</div>
+      <h2 class="section-title">A little poetry, <em>a lot of wishes.</em></h2>
+      <p class="section-intro">कुछ अल्फ़ाज़, सिर्फ़ तुम्हारी खुशियों के नाम।</p>
+      <div class="poetry-grid">
+        <article class="poetry-card"><span class="card-index">01 / A NEW TOMORROW</span><p>बीते हुए कल को मुस्कुराकर भूल जाना,<br>आने वाले कल को दिल से अपनाना।<br>हर दिन नई उम्मीद लेकर आए,<br>2027 तुम्हारी जिंदगी में खुशियाँ सजाए।</p><span class="card-star">✦</span></article>
+        <article class="poetry-card"><span class="card-index">02 / A HEARTFELT PRAYER</span><p>ना कोई गम हो, ना आँखों में नमी हो,<br>हर सुबह तुम्हारी खुशियों से भरी हो।<br>जो सपने देखे हैं दिल ने कभी,<br>2027 में हर ख्वाहिश पूरी हो।</p><span class="card-star">✦</span></article>
+        <article class="poetry-card"><span class="card-index">03 / KEEP SHINING</span><p>वक्त बदले, हालात बदलें,<br>पर चेहरे की मुस्कान कभी कम ना हो।<br>हर रास्ते पर सफलता मिले,<br>और जिंदगी में खुशियों का मौसम कम ना हो।</p><span class="card-star">✦</span></article>
+        <article class="poetry-card"><span class="card-index">04 / DREAMS COME TRUE</span><p>नई सुबह हो, नया उजाला हो,<br>हर सपना तुम्हारा पूरा होने वाला हो।<br>जो कल तक सिर्फ ख्वाब था,<br>2027 में वो हकीकत बनने वाला हो।</p><span class="card-star">✦</span></article>
+      </div>
+      <button class="text-button" data-next="letter">A LETTER FOR YOU <span>↓</span></button>
+    </section>
+
+    <section class="scene letter-section" id="letter">
+      <div class="section-kicker">SEALED WITH WARMTH · 03</div>
+      <h2 class="section-title">A note, <em>just for you.</em></h2>
+      <button class="envelope" id="openLetter" aria-label="Open your letter">
+        <span class="env-back"></span><span class="letter-paper"><span>DEAR FRIEND</span><i>With love,</i></span>
+        <span class="env-flap"></span><span class="env-front"></span><span class="wax">A</span>
+      </button>
+      <p class="tap-hint" id="letterHint">TAP THE ENVELOPE TO OPEN</p>
+      <article class="letter-copy" id="letterCopy" aria-hidden="true">
+        <p>Dear Friend,</p>
+        <p>Life is a beautiful journey filled with memories, challenges and new beginnings.</p>
+        <p>I hope this new year gives you endless happiness, courage to follow your dreams and countless reasons to smile.</p>
+        <p>Thank you for being a part of this beautiful world.</p>
+        <p>May every day of 2027 bring something wonderful into your life.</p>
+        <p class="letter-sign">With love &amp; best wishes,<br><strong>Akash ❤️</strong></p>
+      </article>
+      <button class="text-button" data-next="wishes">MORE WISHES AHEAD <span>↓</span></button>
+    </section>
+
+    <section class="scene content-section wishes-section" id="wishes">
+      <div class="section-kicker">THE THINGS THAT MATTER · 04</div>
+      <h2 class="section-title">May life bring you <em>more of this.</em></h2>
+      <p class="section-intro">हर छोटा-बड़ा सपना, हर दिन एक नई रोशनी।</p>
+      <div class="wish-cloud">
+        <button class="wish-card">✧ <span>Happiness</span></button><button class="wish-card">✦ <span>Success</span></button>
+        <button class="wish-card">☾ <span>Peace</span></button><button class="wish-card">✺ <span>Good Health</span></button>
+        <button class="wish-card">♡ <span>Love</span></button><button class="wish-card">✧ <span>New Opportunities</span></button>
+        <button class="wish-card">✦ <span>Beautiful Memories</span></button>
+      </div>
+      <p class="wish-response" id="wishResponse">Tap a wish and make it yours.</p>
+      <button class="text-button" data-next="celebration">LET'S CELEBRATE <span>↓</span></button>
+    </section>
+
+    <section class="scene celebration" id="celebration">
+      <div class="section-kicker">A MOMENT TO REMEMBER · 05</div>
+      <div class="celebrate-stars">✦　✧　✦　✧　✦</div>
+      <p class="celebrate-small">HERE'S TO EVERYTHING BEAUTIFUL</p>
+      <h2 class="celebrate-title">HAPPY NEW<br><em>YEAR</em> <strong>2027</strong></h2>
+      <p class="subtitle">A thousand possibilities. A fresh beginning.</p>
+      <button class="gold-button" id="celebrateAgain">✨ MAKE THE SKY SPARKLE</button>
+      <button class="text-button" data-next="finalGift">ONE LAST LITTLE THING <span>↓</span></button>
+    </section>
+
+    <section class="scene final-section" id="finalGift">
+      <div class="section-kicker">THE LAST LITTLE SURPRISE · 06</div>
+      <h2 class="section-title">One more gift, <em>from the heart.</em></h2>
+      <button class="mini-gift" id="openFinalGift" aria-label="Open the final gift"><span class="mini-bow">✧</span><span class="mini-lid"></span><span class="mini-body"></span></button>
+      <p class="tap-hint" id="finalHint">A LITTLE SOMETHING, JUST FOR YOU · TAP TO OPEN</p>
+      <div class="final-message" id="finalMessage" aria-hidden="true">
+        <p>एक छोटी सी दुआ है तुम्हारे लिए...</p>
+        <p>तुम्हारी जिंदगी का हर आने वाला दिन,<br>पिछले दिन से ज्यादा खूबसूरत हो।</p>
+        <p>तुम्हारी आँखों में सपने हों,<br>चेहरे पर मुस्कान हो,<br>और दिल में हमेशा उम्मीद हो।</p>
+        <h3>Happy New Year 2027 ❤️</h3>
+        <div class="signature">With love &amp; best wishes,<br><strong>Akash ❤️</strong></div>
+      </div>
+      <footer>CRAFTED WITH WARMTH · AKASH · 2027</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
